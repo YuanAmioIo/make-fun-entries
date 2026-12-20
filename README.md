@@ -1,15 +1,15 @@
-# Toddler's One-Line Negotiation
+# What the Fridge Grumbles at 2 AM
 
-[![make.fun bounty](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
-[![rank](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/YuanAmioIo/make-fun-entries/rank.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
-[![reward](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/YuanAmioIo/make-fun-entries/reward.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
+[![make.fun bounty](https://make.fun/badge/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5.svg)](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
+[![rank](https://make.fun/badge/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5/YuanAmioIo/make-fun-entries/rank.svg)](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
+[![reward](https://make.fun/badge/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5/YuanAmioIo/make-fun-entries/reward.svg)](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
 
-Entered in the make.fun bounty: [https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
+Entered in the make.fun bounty: [https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
 
-make.fun bounty: https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65
+make.fun bounty: https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5
 
-A single funny line (<=120 chars) in a toddler's voice negotiating bedtime, vegetables, or one more story.
+One line (<=139 chars): a complaint grumbled by a refrigerator at 2 AM.
 
 The entry line is in `entry.txt`; `main.py` / `main.ts` expose the same line as a constant and print it when run.
 
-> I eat three peas, you read three books—deal? I already shook my own hand, so it's official.
+> Three yogurts died in June, but sure—stand there in your underwear at 2 a.m. judging my life choices.

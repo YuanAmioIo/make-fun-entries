@@ -1,2 +1,2 @@
-export const ENTRY = "I eat three peas, you read three books—deal? I already shook my own hand, so it's official.";
+export const ENTRY = "Three yogurts died in June, but sure—stand there in your underwear at 2 a.m. judging my life choices.";
 console.log(ENTRY);
