@@ -1,15 +1,15 @@
-# What the Fridge Grumbles at 2 AM
+# One Packet, One Genius Upgrade
 
-[![make.fun bounty](https://make.fun/badge/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5.svg)](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
-[![rank](https://make.fun/badge/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5/YuanAmioIo/make-fun-entries/rank.svg)](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
-[![reward](https://make.fun/badge/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5/YuanAmioIo/make-fun-entries/reward.svg)](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/YuanAmioIo/make-fun-entries/rank.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/YuanAmioIo/make-fun-entries/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
 
-Entered in the make.fun bounty: [https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
+Entered in the make.fun bounty: [https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
 
-make.fun bounty: https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5
+make.fun bounty: https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040
 
-One line (<=139 chars): a complaint grumbled by a refrigerator at 2 AM.
+One English sentence (<=180 chars): the single best real-world upgrade for a packet of instant noodles.
 
 The entry line is in `entry.txt`; `main.py` / `main.ts` expose the same line as a constant and print it when run.
 
-> Three yogurts died in June, but sure—stand there in your underwear at 2 a.m. judging my life choices.
+> Whisk an egg yolk with a spoonful of Kewpie mayo, temper it with hot broth, and stir it back in for a silky, glossy soup that clings to every noodle like tonkotsu.
